@@ -1,0 +1,31 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (lin64) Build 3064766 Wed Nov 18 09:12:47 MST 2020
+| Date         : Wed May 13 22:40:31 2026
+| Host         : ece-kh2120-07.ece.umn.edu running 64-bit Rocky Linux release 8.10 (Green Obsidian)
+| Command      : report_utilization -hierarchical -file ./output/post_synth/fft512_2ch_2par_contig_dif_top_post_synth_util_hier.rpt
+| Design       : fft512_2ch_2par_contig_dif_top
+| Device       : 7a200tfbg676-2
+| Design State : Synthesized
+------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------------+----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|              Instance              |        Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------------------------+----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| fft512_2ch_2par_contig_dif_top     |                (top) |      62419 |      62401 |       0 |   18 | 83357 |      0 |      0 |          4 |
+|   (fft512_2ch_2par_contig_dif_top) |                (top) |      25470 |      25470 |       0 |    0 | 65881 |      0 |      0 |          0 |
+|   u_core                           | fft512_dif_iter_core |      36951 |      36933 |       0 |   18 | 17476 |      0 |      0 |          4 |
+|     (u_core)                       | fft512_dif_iter_core |      36921 |      36903 |       0 |   18 | 17476 |      0 |      0 |          4 |
+|     u_twiddle                      |      twiddle_rom_512 |         30 |         30 |       0 |    0 |     0 |      0 |      0 |          0 |
++------------------------------------+----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+
+
